@@ -1,3 +1,4 @@
+// Task priority levels
 export type Priority = 'Low' | 'Medium' | 'High';
 
 export interface Task {
