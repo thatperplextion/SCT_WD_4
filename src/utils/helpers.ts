@@ -1,3 +1,4 @@
+// Utility functions for task management
 import { Task } from '../types';
 
 export const PRIORITY_COLORS = {
