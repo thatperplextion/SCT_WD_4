@@ -1,3 +1,4 @@
+// Toast notification components
 import { Check, X, AlertTriangle, Info } from 'lucide-react';
 import { Toast } from '../../types';
 
