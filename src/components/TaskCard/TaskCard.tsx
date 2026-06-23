@@ -1,3 +1,4 @@
+// TaskCard component for displaying individual tasks
 import { Check, Trash2 } from 'lucide-react';
 import { Task } from '../../types';
 import { PRIORITY_COLORS } from '../../utils/helpers';
