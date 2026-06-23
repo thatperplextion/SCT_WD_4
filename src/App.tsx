@@ -1,3 +1,4 @@
+// Main App component - Simple To-Do Application
 import { useState } from 'react';
 import { Plus, CheckCircle2 } from 'lucide-react';
 import { TaskForm } from './components/TaskForm';
