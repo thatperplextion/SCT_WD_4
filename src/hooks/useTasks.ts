@@ -1,3 +1,4 @@
+// Custom hook for task management with localStorage persistence
 import { useState, useEffect } from 'react';
 import { Task } from '../types';
 import { generateId } from '../utils/helpers';
