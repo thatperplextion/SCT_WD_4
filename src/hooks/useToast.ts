@@ -1,3 +1,4 @@
+// Custom hook for toast notifications
 import { useState, useCallback } from 'react';
 import { Toast } from '../types';
 import { TOAST_DURATION } from '../constants';
